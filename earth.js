@@ -99,9 +99,9 @@ if (mount) {
     camera.updateProjectionMatrix();
     renderer.setSize(width, height, false);
     const mobile = width < 700;
-    globe.scale.setScalar(mobile ? 1.03 : 1.2);
-    atmosphere.scale.setScalar(mobile ? 1.03 : 1.2);
-    globe.position.set(mobile ? 0.42 : -0.72, mobile ? 0.2 : -0.02, 0);
+    globe.scale.setScalar(mobile ? 1.03 : 0.82);
+    atmosphere.scale.setScalar(mobile ? 1.03 : 0.82);
+    globe.position.set(mobile ? 0.42 : 0.28, mobile ? 0.2 : -0.02, 0);
     atmosphere.position.copy(globe.position);
   }
 
