@@ -101,7 +101,7 @@ if (mount) {
     const mobile = width < 700;
     globe.scale.setScalar(mobile ? 1.03 : 1.2);
     atmosphere.scale.setScalar(mobile ? 1.03 : 1.2);
-    globe.position.set(mobile ? 0.42 : 0.3, mobile ? 0.2 : -0.02, 0);
+    globe.position.set(mobile ? 0.42 : -0.72, mobile ? 0.2 : -0.02, 0);
     atmosphere.position.copy(globe.position);
   }
 
