@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Home by Kobe — a one-stop A-Z home service from project selection to renovation and rental management.">
+  <title>The Home by Kobe — Your Home Journey, Simplified.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="nav" id="top">
+    <a class="brand" href="#top" aria-label="The Home, back to top">
+      <img src="assets/the-home-logo-white.png" alt="The Home by Kobe">
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#projects">Projects</a>
+      <a href="#map">Map</a>
+      <a href="#journey">Our service</a>
+      <a href="#partner">About Kobe</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Talk to us</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-visual" aria-hidden="true">
+        <div class="tower tower-a"></div>
+        <div class="tower tower-b"></div>
+        <div class="tower tower-c"></div>
+        <div class="halo"></div>
+      </div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow">The Home by Kobe · Since 2022</p>
+        <h1>Your home journey,<br><em>simplified.</em></h1>
+        <p class="hero-intro">One dedicated partner from project selection and financial planning to key handover, renovation and rental management.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#projects">Explore projects</a>
+          <a class="text-link" href="#journey">See our service</a>
+        </div>
+      </div>
+      <div class="hero-meta">
+        <span>Kuala Lumpur</span>
+        <span>One-stop A-Z home service</span>
+      </div>
+      <a class="scroll-cue" href="#projects" aria-label="Scroll to projects"><span></span>Scroll</a>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Curated residences</p>
+          <h2>Projects worth<br>coming home to.</h2>
+        </div>
+        <p class="section-note">A focused selection across Klang Valley. Demo information is shown for the first preview and will be replaced with your live inventory.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="filter active" data-filter="all">All projects</button>
+        <button class="filter" data-filter="new">New launch</button>
+        <button class="filter" data-filter="transit">Near MRT</button>
+        <button class="filter" data-filter="investment">Investment</button>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-card-large reveal" data-tags="new transit" data-project="north">
+          <div class="project-art art-one"><span class="art-building"></span></div>
+          <div class="project-info">
+            <div><p class="project-location">Mont Kiara · Demo project</p><h3>North House</h3></div>
+            <div class="project-facts"><span>From RM 680k</span><span>2–4 rooms</span></div>
+          </div>
+          <button class="card-button" aria-label="View North House">View</button>
+        </article>
+        <article class="project-card reveal" data-tags="transit investment" data-project="linea">
+          <div class="project-art art-two"><span class="art-building"></span></div>
+          <div class="project-info">
+            <div><p class="project-location">TRX · Demo project</p><h3>Linea 17</h3></div>
+            <div class="project-facts"><span>From RM 890k</span><span>350m to MRT</span></div>
+          </div>
+          <button class="card-button" aria-label="View Linea 17">View</button>
+        </article>
+        <article class="project-card reveal" data-tags="new investment" data-project="verge">
+          <div class="project-art art-three"><span class="art-building"></span></div>
+          <div class="project-info">
+            <div><p class="project-location">Old Klang Road · Demo project</p><h3>The Verge</h3></div>
+            <div class="project-facts"><span>From RM 520k</span><span>Managed option</span></div>
+          </div>
+          <button class="card-button" aria-label="View The Verge">View</button>
+        </article>
+      </div>
+      <p class="demo-label">Preview content · Replace with confirmed project information before public launch.</p>
+    </section>
+
+    <section class="section map-section" id="map">
+      <div class="map-copy reveal">
+        <p class="eyebrow">Connected living</p>
+        <h2>See where life<br>meets the city.</h2>
+        <p>Explore projects by neighbourhood and transit connection. Select a pin to preview the project and its nearest MRT line.</p>
+        <div class="map-legend">
+          <span><i class="legend-line line-green"></i>MRT Kajang Line</span>
+          <span><i class="legend-line line-yellow"></i>MRT Putrajaya Line</span>
+        </div>
+        <div class="map-selection" aria-live="polite">
+          <span class="selection-number">01</span>
+          <div><strong>North House</strong><small>Mont Kiara · 2.4 km to station</small></div>
+        </div>
+      </div>
+      <div class="map-stage reveal" aria-label="Interactive 3D project map">
+        <div class="map-plane">
+          <svg viewBox="0 0 760 570" role="img" aria-label="Stylised Klang Valley rail map">
+            <defs>
+              <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="1"/></pattern>
+            </defs>
+            <rect width="760" height="570" fill="url(#grid)"/>
+            <path class="district" d="M72 90L280 42l132 93-37 153-206 49L51 240z"/>
+            <path class="district" d="M420 124l216-24 78 154-91 116-212-42-39-122z"/>
+            <path class="district" d="M159 347l206-48 95 95-54 130-227 5-83-92z"/>
+            <path class="rail rail-green" d="M-20 491C140 430 183 451 284 337S476 240 790 154"/>
+            <path class="rail rail-yellow" d="M52-30C103 90 187 155 326 196S518 325 684 598"/>
+            <g class="stations">
+              <circle cx="151" cy="424" r="5"/><circle cx="286" cy="335" r="5"/><circle cx="402" cy="275" r="5"/><circle cx="541" cy="225" r="5"/><circle cx="619" cy="338" r="5"/><circle cx="329" cy="197" r="5"/><circle cx="206" cy="163" r="5"/>
+            </g>
+          </svg>
+          <button class="map-pin pin-one active" data-project="north" style="--x:31%;--y:30%"><span>01</span></button>
+          <button class="map-pin pin-two" data-project="linea" style="--x:54%;--y:48%"><span>02</span></button>
+          <button class="map-pin pin-three" data-project="verge" style="--x:37%;--y:71%"><span>03</span></button>
+          <span class="map-label label-one">Mont Kiara</span>
+          <span class="map-label label-two">TRX</span>
+          <span class="map-label label-three">Old Klang Road</span>
+        </div>
+        <div class="map-controls"><button class="map-tilt active" type="button">3D</button><button class="map-tilt" type="button">2D</button></div>
+      </div>
+    </section>
+
+    <section class="section management" id="journey">
+      <div class="management-title reveal">
+        <p class="eyebrow">Before and after purchase</p>
+        <h2>One journey.<br>One partner.</h2>
+        <p class="journey-intro">Professional guidance through a clear, transparent process — from filtering the right project to making it truly your home.</p>
+      </div>
+      <div class="journey-flow" aria-label="Eight-step home service journey">
+        <div class="journey-phase reveal"><span>Before purchase</span><i></i></div>
+        <div class="journey-row journey-before">
+          <article class="journey-step reveal" style="--delay:0s"><span class="journey-node">01</span><div><h3>Filter projects</h3><p>Curated for your situation and budget.</p></div></article>
+          <article class="journey-step reveal" style="--delay:.09s"><span class="journey-node">02</span><div><h3>Financial planning</h3><p>Budget and eligibility check.</p></div></article>
+          <article class="journey-step reveal" style="--delay:.18s"><span class="journey-node">03</span><div><h3>Profile screening</h3><p>Prepare for a smooth approval.</p></div></article>
+          <article class="journey-step reveal" style="--delay:.27s"><span class="journey-node">04</span><div><h3>Loan submission</h3><p>Bank financing assistance.</p></div></article>
+          <article class="journey-step reveal" style="--delay:.36s"><span class="journey-node">05</span><div><h3>SPA signing</h3><p>Legal contract guidance.</p></div></article>
+        </div>
+        <div class="journey-turn reveal"><span>Purchase complete</span></div>
+        <div class="journey-phase journey-phase-after reveal"><span>After purchase</span><i></i></div>
+        <div class="journey-row journey-after">
+          <article class="journey-step reveal" style="--delay:.05s"><span class="journey-node">06</span><div><h3>Key handover</h3><p>Transition into your new property.</p></div></article>
+          <article class="journey-step reveal" style="--delay:.16s"><span class="journey-node">07</span><div><h3>Defect checking</h3><p>Quality assurance before move-in.</p></div></article>
+          <article class="journey-step reveal" style="--delay:.27s"><span class="journey-node">08</span><div><h3>Renovation & move-in</h3><p>Make the space truly yours.</p></div></article>
+          <div class="journey-finish reveal" style="--delay:.38s"><span>HOME</span><small>Journey complete</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section partner" id="partner">
+      <div class="partner-brand reveal">
+        <img src="assets/the-home-brand-square.png" alt="The Home by Kobe, since 2022">
+      </div>
+      <div class="partner-copy reveal">
+        <p class="eyebrow">Your dedicated project partner</p>
+        <h2>Kobe Yeap</h2>
+        <p class="partner-lead">One point of contact from start to finish — clear communication, no unnecessary middlemen.</p>
+        <ul class="credentials">
+          <li>Founder of The Home @thehomebykobe</li>
+          <li>Former external auditor with finance, tax and audit background (ACCA)</li>
+          <li>Project and business consultant</li>
+          <li>Rental management expertise</li>
+        </ul>
+        <p class="partner-note">Personally overseeing the journey so clients can move forward with clarity and confidence.</p>
+      </div>
+    </section>
+
+    <section class="section stories" id="stories">
+      <div class="stories-visual reveal">
+        <div class="signature-card"><span>WELCOME HOME</span><strong>THE HOME</strong><small>Client signing gallery</small></div>
+        <p>Real signing moments will live here once your approved photos are added.</p>
+      </div>
+      <div class="stories-copy reveal">
+        <p class="eyebrow">Client stories</p>
+        <div class="rating"><span>★★★★★</span><small>Rating module preview</small></div>
+        <blockquote>“A clear, personal journey — from choosing the right project to handing over the keys.”</blockquote>
+        <p class="quote-label">Sample layout only · Awaiting verified client feedback</p>
+        <div class="story-nav"><button type="button" aria-label="Previous story">Prev</button><span></span><button type="button" aria-label="Next story">Next</button></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow reveal">Start with a conversation</p>
+      <h2 class="reveal">Your next home<br>starts <em>here.</em></h2>
+      <p class="reveal">Tell us what you are looking for. We will help you narrow the field.</p>
+      <a class="button button-light reveal" href="https://www.facebook.com/TheHomebyKobe" target="_blank" rel="noreferrer">Contact The Home</a>
+      <div class="contact-orbit" aria-hidden="true"><span>THE HOME · PROPERTY · MANAGEMENT · </span></div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#top"><img src="assets/the-home-logo-white.png" alt="The Home by Kobe"></a>
+    <p>One-stop A-Z home service · Since 2022</p>
+    <div><a href="https://www.facebook.com/TheHomebyKobe" target="_blank" rel="noreferrer">Facebook</a><a href="#top">Back to top</a></div>
+  </footer>
+
+  <dialog class="project-dialog">
+    <button class="dialog-close" type="button" aria-label="Close project details">Close</button>
+    <p class="eyebrow">Project preview</p>
+    <h2 class="dialog-title">North House</h2>
+    <p class="dialog-location">Mont Kiara</p>
+    <div class="dialog-stats"><span><small>Indicative price</small><strong>From RM 680k</strong></span><span><small>Connection</small><strong>2.4 km to station</strong></span></div>
+    <p class="dialog-copy">This is a presentation prototype. Add the official brochure, layouts, facilities, developer details and verified pricing when available.</p>
+    <a class="button button-dark" href="#contact">Ask about this project</a>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
