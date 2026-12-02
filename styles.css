@@ -75,3 +75,5 @@
   .earth-webgl{inset:0}
   .location-pulse{right:40%;top:29%}
 }
+/* Fixed navigation bar */
+.nav{position:fixed;background:rgba(6,23,22,.78);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
