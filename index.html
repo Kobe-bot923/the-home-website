@@ -30,11 +30,9 @@
 
   <main>
     <section class="hero">
-      <div class="hero-visual" aria-hidden="true">
-        <div class="tower tower-a"></div>
-        <div class="tower tower-b"></div>
-        <div class="tower tower-c"></div>
-        <div class="halo"></div>
+      <div class="hero-visual space-scene" aria-hidden="true">
+        <div class="earth-webgl" id="earth-canvas"></div>
+        <div class="location-pulse"><i></i><span>Kuala Lumpur</span></div>
       </div>
       <div class="hero-copy reveal">
         <p class="eyebrow">The Home by Kobe · Since 2022</p>
@@ -219,5 +217,6 @@
     <a class="button button-dark" href="#contact">Ask about this project</a>
   </dialog>
   <script src="script.js"></script>
+  <script type="module" src="earth.js"></script>
 </body>
 </html>
