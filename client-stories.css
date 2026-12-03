@@ -113,14 +113,14 @@
 
 .story-caption strong {
   display: block;
-  font: 700 1rem/1.35 Manrope, sans-serif;
+  font: 700 1.0625rem/1.35 Manrope, sans-serif;
 }
 
 .story-caption small {
   display: block;
   margin-top: .3rem;
   color: #485c56;
-  font-size: .875rem;
+  font-size: .9375rem;
   line-height: 1.4;
 }
 
@@ -149,8 +149,18 @@
 }
 
 @media (max-width: 600px) {
-  .story-track { grid-auto-columns: 82%; }
-  .story-track img { aspect-ratio: 6 / 5; }
+  .client-stories h2 { font-size: clamp(2.75rem, 10.5vw, 3.5rem); }
+
+  .story-track {
+    grid-auto-columns: 88%;
+    margin-inline: calc(-1 * var(--pad));
+    padding-inline: var(--pad);
+    scroll-padding-inline: var(--pad);
+  }
+
+  .story-track img { aspect-ratio: 1; }
+  .story-caption strong { font-size: 1.1875rem; }
+  .story-caption small { font-size: 1rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
