@@ -13,12 +13,18 @@
 }
 
 .client-stories h2 {
-  font-size: clamp(2.65rem, 5.5vw, 5.5rem);
+  font-size: clamp(2.65rem, 5.3vw, 5.25rem);
+  line-height: .98;
 }
 
 .client-stories h2 em {
   font: italic 400 1em Georgia, serif;
   color: #ddd0aa;
+}
+
+.stories-intro {
+  margin: .7rem 0 0;
+  color: #d8ded6;
 }
 
 .stories-controls {
@@ -100,10 +106,22 @@
   background: #d8d4c7;
 }
 
-.story-track a span {
+.story-caption {
   display: block;
   padding: .75rem .3rem .35rem;
+}
+
+.story-caption strong {
+  display: block;
   font: 700 1rem/1.35 Manrope, sans-serif;
+}
+
+.story-caption small {
+  display: block;
+  margin-top: .3rem;
+  color: #485c56;
+  font-size: .875rem;
+  line-height: 1.4;
 }
 
 .story-photo {
