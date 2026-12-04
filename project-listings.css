@@ -278,6 +278,7 @@ html:not(.project-catalog) .project-grid > * {
 
 @media (max-width: 650px) {
   html:not(.project-catalog) .projects .section-head {
+    display: flex;
     flex-direction: row;
     align-items: end;
     gap: .25rem;
@@ -289,7 +290,16 @@ html:not(.project-catalog) .project-grid > * {
   }
 
   html:not(.project-catalog) .projects .section-head .eyebrow { margin-bottom: .6rem; }
-  html:not(.project-catalog) .projects .filters { margin-bottom: 1rem; }
+  html:not(.project-catalog) .projects .filters {
+    gap: .35rem;
+    margin-bottom: 1rem;
+  }
+
+  html:not(.project-catalog) .projects .filter {
+    min-height: 44px;
+    padding-inline: .48rem;
+    font-size: .75rem;
+  }
   html:not(.project-catalog) .projects .project-grid { --card-gap: .3rem; }
   html:not(.project-catalog) .projects .project-card { border-radius: .4rem; }
   html:not(.project-catalog) .listing-media { aspect-ratio: 1.3; }
