@@ -1,0 +1,177 @@
+.projects {
+  scroll-margin-top: 88px;
+}
+
+.projects .section-note {
+  max-width: 28ch;
+}
+
+.projects .filters {
+  margin-top: clamp(1.5rem, 3.5vw, 3rem);
+}
+
+.projects .project-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.9rem, 2vw, 2rem);
+}
+
+.projects .project-card {
+  display: flex;
+  min-height: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #dacfbf;
+  border-radius: 1rem;
+  background: #f4efe5;
+  color: #0e211d;
+}
+
+.projects .project-card[hidden] {
+  display: none;
+}
+
+.listing-media {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  aspect-ratio: 3 / 2;
+  background: #1c3730;
+}
+
+.listing-media::after {
+  position: absolute;
+  z-index: -1;
+  inset: 50% 0 0;
+  background: linear-gradient(transparent, #061613af);
+  content: "";
+}
+
+.listing-media img {
+  position: relative;
+  z-index: -2;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.listing-demo {
+  position: absolute;
+  top: .85rem;
+  left: .85rem;
+  padding: .24rem .5rem;
+  border-radius: .25rem;
+  background: #092420ea;
+  color: #fff9ef;
+  font-size: .64rem;
+  font-weight: 600;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.listing-tags {
+  position: absolute;
+  inset: auto .85rem .85rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.listing-tags li {
+  padding: .28rem .68rem;
+  border-radius: 999px;
+  background: #12433a;
+  color: #fff9ef;
+  font-size: .72rem;
+  font-weight: 600;
+}
+
+.listing-tags li:first-child {
+  background: #e9cf94;
+  color: #1b2b22;
+}
+
+.listing-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: clamp(.9rem, 1.5vw, 1.45rem);
+}
+
+.listing-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .15rem .8rem;
+  color: #4a6058;
+  font-size: .81rem;
+}
+
+.listing-content h3 {
+  margin: .38rem 0 .95rem;
+  overflow-wrap: anywhere;
+  font: 700 clamp(1.4rem, 2vw, 2rem)/1.15 Manrope, sans-serif;
+  letter-spacing: -.035em;
+}
+
+.listing-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 .8rem;
+  margin-top: auto;
+  padding-top: .35rem;
+  border-top: 1px solid #d8cfc0;
+}
+
+.listing-price {
+  color: #4a6058;
+  font-size: .8rem;
+}
+
+.listing-price strong {
+  color: #153d33;
+  font-size: clamp(.98rem, 1.2vw, 1.24rem);
+  font-variant-numeric: tabular-nums;
+}
+
+.projects .card-button {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  gap: .42rem;
+  width: auto;
+  height: auto;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #155145;
+  font-size: .86rem;
+  font-weight: 700;
+  backdrop-filter: none;
+}
+
+.projects .project-card:hover .card-button,
+.projects .card-button:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.projects .card-button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+@media (max-width: 950px) {
+  .projects .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 620px) {
+  .projects .project-grid { grid-template-columns: minmax(0, 1fr); }
+}

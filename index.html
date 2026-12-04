@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="site-background.css">
   <link rel="stylesheet" href="home-journey.css?v=4">
   <link rel="stylesheet" href="founder.css?v=12">
+  <link rel="stylesheet" href="project-listings.css">
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
@@ -53,13 +54,13 @@
       <a class="scroll-cue" href="#projects" aria-label="Scroll to projects"><span></span>Scroll</a>
     </section>
 
-    <section class="section projects" id="projects">
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
       <div class="section-head reveal">
         <div>
           <p class="eyebrow">Curated residences</p>
-          <h2>Projects worth<br>coming home to.</h2>
+          <h2 id="projects-title">Featured projects</h2>
         </div>
-        <p class="section-note">A focused selection across Klang Valley. Demo information is shown for the first preview and will be replaced with your live inventory.</p>
+        <p class="section-note">Explore a selection of properties across Klang Valley.</p>
       </div>
       <div class="filters" role="group" aria-label="Filter projects">
         <button class="filter active" data-filter="all">All projects</button>
@@ -68,32 +69,61 @@
         <button class="filter" data-filter="investment">Investment</button>
       </div>
       <div class="project-grid">
-        <article class="project-card project-card-large reveal" data-tags="new transit" data-project="north">
-          <div class="project-art art-one"><span class="art-building"></span></div>
-          <div class="project-info">
-            <div><p class="project-location">Mont Kiara · Demo project</p><h3>North House</h3></div>
-            <div class="project-facts"><span>From RM 680k</span><span>2–4 rooms</span></div>
+        <article class="project-card reveal" data-tags="new transit" data-project="north">
+          <div class="listing-media">
+            <img src="assets/projects/north-house.webp" width="768" height="512" alt="" loading="lazy" decoding="async">
+            <span class="listing-demo">Demo project</span>
+            <ul class="listing-tags" role="list">
+              <li>New launch</li>
+            </ul>
           </div>
-          <button class="card-button" aria-label="View North House">View</button>
+          <div class="listing-content">
+            <div class="listing-meta"><span>Mont Kiara</span><span>2–4 rooms</span></div>
+            <h3>North House</h3>
+            <div class="listing-footer">
+              <span class="listing-price">From <strong>RM 680,000</strong></span>
+              <button type="button" class="card-button" aria-label="View details for North House">View details <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
         </article>
         <article class="project-card reveal" data-tags="transit investment" data-project="linea">
-          <div class="project-art art-two"><span class="art-building"></span></div>
-          <div class="project-info">
-            <div><p class="project-location">TRX · Demo project</p><h3>Linea 17</h3></div>
-            <div class="project-facts"><span>From RM 890k</span><span>350m to MRT</span></div>
+          <div class="listing-media">
+            <img src="assets/projects/linea-17.webp" width="768" height="512" alt="" loading="lazy" decoding="async">
+            <span class="listing-demo">Demo project</span>
+            <ul class="listing-tags" role="list">
+              <li>Near MRT</li>
+              <li>Investment</li>
+            </ul>
           </div>
-          <button class="card-button" aria-label="View Linea 17">View</button>
+          <div class="listing-content">
+            <div class="listing-meta"><span>TRX</span><span>350 m to MRT</span></div>
+            <h3>Linea 17</h3>
+            <div class="listing-footer">
+              <span class="listing-price">From <strong>RM 890,000</strong></span>
+              <button type="button" class="card-button" aria-label="View details for Linea 17">View details <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
         </article>
         <article class="project-card reveal" data-tags="new investment" data-project="verge">
-          <div class="project-art art-three"><span class="art-building"></span></div>
-          <div class="project-info">
-            <div><p class="project-location">Old Klang Road · Demo project</p><h3>The Verge</h3></div>
-            <div class="project-facts"><span>From RM 520k</span><span>Managed option</span></div>
+          <div class="listing-media">
+            <img src="assets/projects/the-verge.webp" width="768" height="512" alt="" loading="lazy" decoding="async">
+            <span class="listing-demo">Demo project</span>
+            <ul class="listing-tags" role="list">
+              <li>New launch</li>
+              <li>Investment</li>
+            </ul>
           </div>
-          <button class="card-button" aria-label="View The Verge">View</button>
+          <div class="listing-content">
+            <div class="listing-meta"><span>Old Klang Road</span><span>Managed option</span></div>
+            <h3>The Verge</h3>
+            <div class="listing-footer">
+              <span class="listing-price">From <strong>RM 520,000</strong></span>
+              <button type="button" class="card-button" aria-label="View details for The Verge">View details <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
         </article>
       </div>
-      <p class="demo-label">Preview content · Replace with confirmed project information before public launch.</p>
+      <p class="demo-label">Demo listings with illustrative imagery and sample prices.</p>
     </section>
 
     <section class="section map-section" id="map">
