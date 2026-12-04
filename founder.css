@@ -3,6 +3,7 @@
   container-type: inline-size;
   max-inline-size: 114rem;
   margin-inline: auto;
+  scroll-margin-top: 88px;
   position: relative;
   isolation: isolate;
   aspect-ratio: 1346 / 754;
