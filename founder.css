@@ -1,12 +1,12 @@
 .founder-feature {
   --founder-white: #f6eee5;
   container-type: inline-size;
-  max-inline-size: 114rem;
+  max-inline-size: 105rem;
   margin-inline: auto;
   scroll-margin-top: 88px;
   position: relative;
   isolation: isolate;
-  aspect-ratio: 1346 / 754;
+  aspect-ratio: 1346 / 705;
   overflow: hidden;
   color: var(--founder-white);
 }
@@ -14,11 +14,11 @@
 .founder-heading {
   position: absolute;
   z-index: 0;
-  top: 37.2%;
-  left: 26.8%;
+  top: 36.5%;
+  left: 24.9%;
   right: 0;
   margin: 0;
-  font: 850 7.9cqw/.93 system-ui, sans-serif;
+  font: 850 7.3cqw/.93 system-ui, sans-serif;
   letter-spacing: -.075em;
   white-space: nowrap;
 }
@@ -27,7 +27,7 @@
   position: absolute;
   z-index: 1;
   inset: 0 auto 0 0;
-  width: 45.2%;
+  width: 47.5%;
   margin: 0;
 }
 
@@ -41,7 +41,7 @@
 
 .founder-nameplate {
   position: absolute;
-  inset: auto 10% 15.7% 9%;
+  inset: auto 20% 15.7% 8%;
   color: var(--founder-white);
   text-shadow: 0 2px 12px #1118;
 }
@@ -80,6 +80,46 @@
   }
 }
 
+.founder-bio {
+  position: absolute;
+  top: 51%;
+  left: 48.5%;
+  right: var(--pad);
+  max-width: 39rem;
+  font-size: clamp(.9rem, 1.2cqw, 1.08rem);
+  line-height: 1.55;
+}
+
+.founder-bio-label {
+  display: inline-block;
+  margin: 0 0 .35rem;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.founder-bio h3 {
+  margin: 0 0 .55rem;
+  font: 500 clamp(1.55rem, 2.7cqw, 2.65rem)/1.05 Manrope, sans-serif;
+  letter-spacing: -.04em;
+}
+
+.founder-bio-intro { margin: 0; }
+
+.founder-bio-credentials {
+  margin: .7rem 0;
+  padding-inline-start: 1.1em;
+  color: #d5dfd9;
+}
+
+.founder-bio-credentials li::marker { color: #e7c878; }
+
+.founder-bio-note {
+  margin: 0;
+  color: #bfccc4;
+}
+
 @media (max-width: 900px) {
   .founder-feature {
     aspect-ratio: auto;
@@ -98,15 +138,21 @@
     position: relative;
     inset: auto;
     width: min(100%, 31rem);
-    aspect-ratio: 1122 / 1402;
+    aspect-ratio: 1270 / 1402;
   }
 
   .founder-portrait img { object-position: center bottom; }
 
-  .founder-nameplate { inset-inline: 8%; }
+  .founder-nameplate { inset-inline: 8% 20%; }
   .founder-name { font-size: clamp(2.8rem, 12vw, 5.4rem); }
   .founder-nameplate p { font-size: clamp(.66rem, 2.8vw, .94rem); }
 
+  .founder-bio {
+    position: relative;
+    inset: auto;
+    margin: 1.45rem var(--pad) 0;
+    font-size: .95rem;
+  }
 }
 
 @media (forced-colors: active) {
