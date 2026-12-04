@@ -4,6 +4,7 @@
   --founder-title-top: 36.5%;
   --founder-title-size: 7.3cqw;
   --founder-title-leading: .93;
+  --founder-bio-start: calc(var(--founder-title-top) + var(--founder-title-size) * var(--founder-title-leading) + clamp(.9rem, 1.5cqw, 1.45rem));
   --founder-divider: 75%;
   --founder-rule-color: #e7c878b8;
   container-type: inline-size;
@@ -108,14 +109,14 @@
   z-index: 2;
   inset: 0 var(--pad) 0 var(--founder-copy-start);
   display: grid;
-  grid-template-rows: var(--founder-divider) auto;
+  grid-template-rows: var(--founder-bio-start) calc(var(--founder-divider) - var(--founder-bio-start)) auto;
   max-width: 45rem;
   font-size: clamp(.9rem, 1.2cqw, 1.08rem);
   line-height: 1.55;
 }
 
 .founder-bio-overview {
-  padding-top: calc(var(--founder-title-top) + var(--founder-title-size) * var(--founder-title-leading) + clamp(.9rem, 1.5cqw, 1.45rem));
+  grid-row: 2;
 }
 
 .founder-viewing {
@@ -139,6 +140,7 @@
 }
 
 .founder-bio-details {
+  grid-row: 3;
   padding-top: .65rem;
   border-top: 1px solid var(--founder-rule-color);
 }
