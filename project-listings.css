@@ -6,8 +6,18 @@
   max-width: 28ch;
 }
 
-.projects .filters {
-  margin-top: clamp(1.5rem, 3.5vw, 3rem);
+.listing-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(.35rem, 1.5vw, 1rem);
+  margin: clamp(1.5rem, 3.5vw, 3rem) 0 clamp(1rem, 2.5vw, 2rem);
+}
+
+.projects .listing-toolbar .filters {
+  min-width: 0;
+  margin: 0;
+  scrollbar-width: none;
 }
 
 .projects .project-grid {
@@ -277,13 +287,6 @@ html:not(.project-catalog) .project-grid > * {
 }
 
 @media (max-width: 650px) {
-  html:not(.project-catalog) .projects .section-head {
-    display: flex;
-    flex-direction: row;
-    align-items: end;
-    gap: .25rem;
-  }
-
   html:not(.project-catalog) .projects .section-head h2 {
     font-size: clamp(1.58rem, 7vw, 2.5rem);
     letter-spacing: -.055em;
@@ -292,7 +295,6 @@ html:not(.project-catalog) .project-grid > * {
   html:not(.project-catalog) .projects .section-head .eyebrow { margin-bottom: .6rem; }
   html:not(.project-catalog) .projects .filters {
     gap: .35rem;
-    margin-bottom: 1rem;
   }
 
   html:not(.project-catalog) .projects .filter {

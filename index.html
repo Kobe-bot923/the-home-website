@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="site-background.css">
   <link rel="stylesheet" href="home-journey.css?v=4">
   <link rel="stylesheet" href="founder.css?v=12">
-  <link rel="stylesheet" href="project-listings.css?v=3">
+  <link rel="stylesheet" href="project-listings.css?v=4">
   <script>
     if (new URLSearchParams(location.search).get("view") === "all") {
       document.documentElement.classList.add("project-catalog");
@@ -65,17 +65,19 @@
           <p class="eyebrow">Curated residences</p>
           <h2 id="projects-title"><span class="featured-title">Featured projects</span><span class="catalog-title">All projects</span></h2>
         </div>
+        <a class="listing-back" href="index.html#projects">← Back to featured projects</a>
+      </div>
+      <div class="listing-toolbar">
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter active" data-filter="all">All projects</button>
+          <button class="filter" data-filter="new">New launch</button>
+          <button class="filter" data-filter="transit">Near MRT</button>
+          <button class="filter" data-filter="investment">Investment</button>
+        </div>
         <div class="listing-controls" role="group" aria-label="Scroll featured projects" hidden>
           <button type="button" data-project-step="-1" aria-controls="project-track" aria-label="Previous project" disabled>‹</button>
           <button type="button" data-project-step="1" aria-controls="project-track" aria-label="Next project">›</button>
         </div>
-        <a class="listing-back" href="index.html#projects">← Back to featured projects</a>
-      </div>
-      <div class="filters" role="group" aria-label="Filter projects">
-        <button class="filter active" data-filter="all">All projects</button>
-        <button class="filter" data-filter="new">New launch</button>
-        <button class="filter" data-filter="transit">Near MRT</button>
-        <button class="filter" data-filter="investment">Investment</button>
       </div>
       <div class="project-grid" id="project-track">
         <article class="project-card reveal" data-tags="new transit" data-project="north">
