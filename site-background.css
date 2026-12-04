@@ -1,0 +1,73 @@
+:root {
+  --site-canvas: #04110f;
+  --canvas-text: #edf2eb;
+  --canvas-muted: #b9cbc3;
+  --canvas-border: #45635b;
+}
+
+body {
+  background-color: var(--site-canvas);
+}
+
+main {
+  background:
+    radial-gradient(ellipse 85% 14% at 95% 34%, #17362e 0%, transparent 100%),
+    radial-gradient(ellipse 75% 13% at 8% 67%, #102b25 0%, transparent 100%),
+    radial-gradient(ellipse 76% 11% at 84% 86%, #102720 0%, transparent 100%),
+    var(--site-canvas);
+}
+
+.projects,
+.map-section,
+.compact-home-journey,
+.partner,
+.client-stories,
+.contact {
+  background: transparent;
+}
+
+.hero::after {
+  background:
+    linear-gradient(to bottom, transparent 72%, var(--site-canvas)),
+    linear-gradient(90deg, #020807fc 0%, #020807d6 41%, #02080733 67%, #02080708 100%);
+}
+
+.hero .space-scene {
+  -webkit-mask-image: linear-gradient(to bottom, black 76%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 76%, transparent 100%);
+}
+
+.projects {
+  color: var(--canvas-text);
+}
+
+.projects .section-note,
+.projects .demo-label {
+  color: var(--canvas-muted);
+}
+
+.projects .filter {
+  border-color: var(--canvas-border);
+  color: var(--canvas-text);
+}
+
+.projects .filter.active {
+  border-color: var(--champagne);
+  background: var(--champagne);
+  color: var(--site-canvas);
+}
+
+.projects .filter:focus-visible {
+  outline: 2px solid var(--champagne);
+  outline-offset: 2px;
+}
+
+footer {
+  background: var(--site-canvas);
+}
+
+@media (max-width: 850px) {
+  .hero::after {
+    background: linear-gradient(to bottom, #0208070d 10%, #0208072e 42%, #04110fee 72%, var(--site-canvas) 100%);
+  }
+}
