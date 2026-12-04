@@ -30,6 +30,22 @@
 .compact-home-journey .stop-5 .step-copy p,
 .compact-home-journey .stop-6 .step-copy h3 { color:var(--gold); }
 .compact-home-journey .journey-shimmer.reveal { opacity:1; transform:none; transition:none; }
+
+@media (min-width: 901px) {
+  .compact-home-journey h2 {
+    font-size: clamp(3.75rem, 5.15vw, 5.25rem);
+  }
+
+  .compact-home-journey .compact-track {
+    width: min(100%, clamp(52rem, 72vw, 74rem));
+    margin-inline: auto;
+  }
+
+  .compact-home-journey .compact-roadway path:not(.lane) {
+    stroke-width: clamp(15px, 1.22vw, 19px);
+  }
+}
+
 @media (prefers-reduced-motion:no-preference) {
   .compact-home-journey h2 em.visible { animation:th-gold-sweep 2.4s ease-in-out 2 alternate both; }
   .compact-home-journey .journey-shimmer.visible::after { animation:th-gold-glint 1.6s ease-in-out .5s 3 both; }
