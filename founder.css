@@ -37,7 +37,7 @@
   left: 24.9%;
   right: 0;
   margin: 0;
-  font: 850 var(--founder-title-size)/var(--founder-title-leading) system-ui, sans-serif;
+  font: 750 var(--founder-title-size)/var(--founder-title-leading) system-ui, sans-serif;
   letter-spacing: -.075em;
   white-space: nowrap;
 }
