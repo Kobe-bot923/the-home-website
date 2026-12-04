@@ -8,12 +8,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261203-3">
+  <link rel="stylesheet" href="styles.css?v=20261203-2">
   <link rel="stylesheet" href="client-stories.css?v=3">
   <link rel="stylesheet" href="site-background.css">
   <link rel="stylesheet" href="home-journey.css?v=4">
   <link rel="stylesheet" href="founder.css?v=12">
-  <link rel="stylesheet" href="project-listings.css">
+  <link rel="stylesheet" href="project-listings.css?v=2">
+  <script>
+    if (new URLSearchParams(location.search).get("view") === "all") {
+      document.documentElement.classList.add("project-catalog");
+    }
+  </script>
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
@@ -58,9 +63,13 @@
       <div class="section-head reveal">
         <div>
           <p class="eyebrow">Curated residences</p>
-          <h2 id="projects-title">Featured projects</h2>
+          <h2 id="projects-title"><span class="featured-title">Featured projects</span><span class="catalog-title">All projects</span></h2>
         </div>
-        <p class="section-note">Explore a selection of properties across Klang Valley.</p>
+        <div class="listing-controls" role="group" aria-label="Scroll featured projects" hidden>
+          <button type="button" data-project-step="-1" aria-controls="project-track" aria-label="Previous project" disabled>‹</button>
+          <button type="button" data-project-step="1" aria-controls="project-track" aria-label="Next project">›</button>
+        </div>
+        <a class="listing-back" href="index.html#projects">← Back to featured projects</a>
       </div>
       <div class="filters" role="group" aria-label="Filter projects">
         <button class="filter active" data-filter="all">All projects</button>
@@ -68,7 +77,7 @@
         <button class="filter" data-filter="transit">Near MRT</button>
         <button class="filter" data-filter="investment">Investment</button>
       </div>
-      <div class="project-grid">
+      <div class="project-grid" id="project-track">
         <article class="project-card reveal" data-tags="new transit" data-project="north">
           <div class="listing-media">
             <img src="assets/projects/north-house.webp" width="768" height="512" alt="" loading="lazy" decoding="async">
@@ -81,7 +90,7 @@
             <div class="listing-meta"><span>Mont Kiara</span><span>2–4 rooms</span></div>
             <h3>North House</h3>
             <div class="listing-footer">
-              <span class="listing-price">From <strong>RM 680,000</strong></span>
+              <span class="listing-price"><span class="listing-full-price">From <strong>RM 680,000</strong></span><strong class="listing-short-price">RM 680k</strong></span>
               <button type="button" class="card-button" aria-label="View details for North House">View details <span aria-hidden="true">→</span></button>
             </div>
           </div>
@@ -99,7 +108,7 @@
             <div class="listing-meta"><span>TRX</span><span>350 m to MRT</span></div>
             <h3>Linea 17</h3>
             <div class="listing-footer">
-              <span class="listing-price">From <strong>RM 890,000</strong></span>
+              <span class="listing-price"><span class="listing-full-price">From <strong>RM 890,000</strong></span><strong class="listing-short-price">RM 890k</strong></span>
               <button type="button" class="card-button" aria-label="View details for Linea 17">View details <span aria-hidden="true">→</span></button>
             </div>
           </div>
@@ -117,11 +126,27 @@
             <div class="listing-meta"><span>Old Klang Road</span><span>Managed option</span></div>
             <h3>The Verge</h3>
             <div class="listing-footer">
-              <span class="listing-price">From <strong>RM 520,000</strong></span>
+              <span class="listing-price"><span class="listing-full-price">From <strong>RM 520,000</strong></span><strong class="listing-short-price">RM 520k</strong></span>
               <button type="button" class="card-button" aria-label="View details for The Verge">View details <span aria-hidden="true">→</span></button>
             </div>
           </div>
         </article>
+        <article class="project-card project-card-east reveal" data-tags="new" data-project="east">
+          <div class="listing-media">
+            <img src="assets/projects/north-house.webp" width="768" height="512" alt="" loading="lazy" decoding="async">
+            <span class="listing-demo">Demo project</span>
+            <ul class="listing-tags" role="list"><li>New launch</li></ul>
+          </div>
+          <div class="listing-content">
+            <div class="listing-meta"><span>Klang Valley</span></div>
+            <h3>East Court</h3>
+            <div class="listing-footer">
+              <span class="listing-price"><span class="listing-full-price">From <strong>RM 650,000</strong></span><strong class="listing-short-price">RM 650k</strong></span>
+              <button type="button" class="card-button" aria-label="View details for East Court">View details <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+        </article>
+        <a class="listing-more" href="?view=all#projects">View all projects <span aria-hidden="true">→</span></a>
       </div>
       <p class="demo-label">Demo listings with illustrative imagery and sample prices.</p>
     </section>
@@ -340,9 +365,9 @@
     <p class="dialog-copy">This is a presentation prototype. Add the official brochure, layouts, facilities, developer details and verified pricing when available.</p>
     <a class="button button-dark" href="#contact">Ask about this project</a>
   </dialog>
-  <script src="script.js?v=20261203-2"></script>
-  <script type="module" src="earth.js?v=20261203-2"></script>
+  <script src="script.js?v=20261205-1"></script>
   <script src="client-stories.js" defer></script>
+  <script type="module" src="earth.js?v=20261203-2"></script>
   <script src="home-journey.js" defer></script>
 </body>
 </html>
