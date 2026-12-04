@@ -1,6 +1,7 @@
 .founder-feature {
   --founder-white: #f6eee5;
   container-type: inline-size;
+  inline-size: 100%;
   max-inline-size: 105rem;
   margin-inline: auto;
   scroll-margin-top: 88px;
