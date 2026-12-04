@@ -165,12 +165,6 @@
   overflow-wrap: anywhere;
 }
 
-.founder-bio-note {
-  max-width: 65ch;
-  margin: 0;
-  color: #bfccc4;
-}
-
 @media (max-width: 900px) {
   .founder-feature {
     aspect-ratio: auto;
