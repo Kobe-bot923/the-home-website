@@ -1,5 +1,81 @@
 [
   {
+    "title": "M Azura",
+    "location": "Setapak",
+    "price": 385000,
+    "sellingPoints": [
+      "First Home Buyer",
+      "Family Living",
+      "Resort-Style Living",
+      "300 m to MRT3",
+      "Easy Access to Major Highways"
+    ],
+    "featured": true,
+    "tenure": "Leasehold",
+    "completion": "Q3 2028",
+    "developer": "Mah Sing",
+    "titleType": "HDA",
+    "id": "m-azura",
+    "bedrooms": "2–4 rooms",
+    "highlight": "2–4 rooms",
+    "size": "700–1,000 sq ft",
+    "tags": [
+      "transit"
+    ],
+    "badges": [],
+    "description": "Set on four acres in Setapak, M Azura looks towards the mountains on one side and the Kuala Lumpur skyline on the other. Resort-style facilities include swimming pools, a gym and a barbecue area.",
+    "detailPage": "projects/m-azura.html",
+    "gallery": [
+      "projects/m-azura-gallery-facade.webp",
+      "projects/m-azura-gallery-bbq.webp",
+      "projects/m-azura-gallery-gym.webp",
+      "projects/m-azura-gallery-kid-pool.webp",
+      "projects/m-azura-gallery-pool.webp"
+    ],
+    "galleryCaptions": {
+      "projects/m-azura-gallery-facade.webp": "Tower exterior",
+      "projects/m-azura-gallery-bbq.webp": "Barbecue area",
+      "projects/m-azura-gallery-gym.webp": "Gym",
+      "projects/m-azura-gallery-kid-pool.webp": "Children’s pool",
+      "projects/m-azura-gallery-pool.webp": "Swimming pool"
+    },
+    "image": "projects/m-azura-gallery-facade.webp",
+    "floorPlans": [
+      "projects/m-azura-floor-plan-a.webp",
+      "projects/m-azura-floor-plan-b.webp",
+      "projects/m-azura-floor-plan-c.webp"
+    ],
+    "floorPlanSpecs": [
+      {
+        "type": "A",
+        "area": "700",
+        "bedrooms": 2,
+        "bathrooms": 2,
+        "gardenArea": "",
+        "width": 563,
+        "height": 652
+      },
+      {
+        "type": "B",
+        "area": "850",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "gardenArea": "",
+        "width": 591,
+        "height": 718
+      },
+      {
+        "type": "C",
+        "area": "1,000",
+        "bedrooms": 4,
+        "bathrooms": 2,
+        "gardenArea": "",
+        "width": 735,
+        "height": 676
+      }
+    ]
+  },
+  {
     "title": "PV22",
     "location": "Setapak",
     "price": 290000,
