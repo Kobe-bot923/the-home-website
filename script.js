@@ -78,8 +78,22 @@ function makeProjectCard(project) {
     fullPrice.textContent = "Price on request";
     shortPrice.textContent = "Enquire";
   }
-  card.querySelector(".card-button").setAttribute("aria-label", "View details for " + project.title);
-  card.addEventListener("click", () => openProject(project));
+  const action = card.querySelector(".card-button");
+  const label = "View details for " + project.title;
+  if (/^projects\/[a-z0-9][a-z0-9_-]*\.html$/i.test(project.detailPage ?? "")) {
+    const link = document.createElement("a");
+    link.className = action.className;
+    link.href = project.detailPage;
+    link.setAttribute("aria-label", label);
+    link.append(...action.childNodes);
+    action.replaceWith(link);
+    card.addEventListener("click", event => {
+      if (!event.target.closest("a")) window.location.assign(link.href);
+    });
+  } else {
+    action.setAttribute("aria-label", label);
+    card.addEventListener("click", () => openProject(project));
+  }
   return card;
 }
 
