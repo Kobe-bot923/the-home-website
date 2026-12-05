@@ -1,13 +1,126 @@
 [
   {
+    "title": "M Mira",
+    "location": "Wangsa Maju",
+    "price": 470000,
+    "highlight": "3–5 Rooms",
+    "connection": "",
+    "description": "M Mira brings contemporary architecture and local heritage together in Wangsa Maju. Its design draws on four ideas known as Modern, Indah, Relaks and Anyaman. Landscaped greenery, calm interiors and details inspired by traditional weaving give the development a sense of place.",
+    "developer": "Mah Sing",
+    "tenure": "Leasehold",
+    "size": "800–1,050 sq ft",
+    "completion": "Q4 2031",
+    "video": "",
+    "id": "m-mira-residences",
+    "highlights": [
+      "Fully residential title",
+      "Three layouts with 3–5 bedrooms"
+    ],
+    "tags": [],
+    "image": "projects/m-mira-gallery-facade.webp",
+    "featured": true,
+    "detailPage": "projects/m-mira-residences.html",
+    "gallery": [
+      "projects/m-mira-gallery-facade.webp",
+      "projects/m-mira-gallery-entrance.webp",
+      "projects/m-mira-gallery-pool.webp",
+      "projects/m-mira-gallery-playground.webp",
+      "projects/m-mira-gallery-car-park.webp"
+    ],
+    "floorPlans": [
+      "projects/m-mira-floor-plan-a.webp",
+      "projects/m-mira-floor-plan-a1.webp",
+      "projects/m-mira-floor-plan-b.webp",
+      "projects/m-mira-floor-plan-b1.webp",
+      "projects/m-mira-floor-plan-c.webp",
+      "projects/m-mira-floor-plan-c1.webp"
+    ],
+    "titleType": "Residential",
+    "sellingPoints": [
+      "First Home Buyer",
+      "Family Living",
+      "Low Density",
+      "Butterfly Layout",
+      "Queen Bed Fits Every Bedroom"
+    ],
+    "galleryCaptions": {
+      "projects/m-mira-gallery-facade.webp": "Tower exterior",
+      "projects/m-mira-gallery-entrance.webp": "Main entrance",
+      "projects/m-mira-gallery-pool.webp": "Swimming pool",
+      "projects/m-mira-gallery-playground.webp": "Children’s playground",
+      "projects/m-mira-gallery-car-park.webp": "Car park ramp"
+    },
+    "floorPlanSpecs": [
+      {
+        "type": "A",
+        "area": "800",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "gardenArea": "",
+        "width": 760,
+        "height": 859
+      },
+      {
+        "type": "A1",
+        "area": "800",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "gardenArea": "119",
+        "width": 760,
+        "height": 914
+      },
+      {
+        "type": "B",
+        "area": "900",
+        "bedrooms": 4,
+        "bathrooms": 2,
+        "gardenArea": "",
+        "width": 760,
+        "height": 691
+      },
+      {
+        "type": "B1",
+        "area": "800",
+        "bedrooms": 4,
+        "bathrooms": 2,
+        "gardenArea": "119",
+        "width": 760,
+        "height": 789
+      },
+      {
+        "type": "C",
+        "area": "1,050",
+        "bedrooms": 5,
+        "bathrooms": 3,
+        "gardenArea": "",
+        "width": 760,
+        "height": 674
+      },
+      {
+        "type": "C1",
+        "area": "1,050",
+        "bedrooms": 5,
+        "bathrooms": 3,
+        "gardenArea": "119",
+        "width": 760,
+        "height": 716
+      }
+    ]
+  },
+  {
     "id": "north",
     "title": "North House",
     "location": "Mont Kiara",
     "price": 680000,
     "highlight": "2–4 rooms",
     "connection": "2.4 km to station",
-    "tags": ["new", "transit"],
-    "badges": ["New launch"],
+    "tags": [
+      "new",
+      "transit"
+    ],
+    "badges": [
+      "New launch"
+    ],
     "image": "assets/projects/north-house.webp",
     "featured": true,
     "demo": true
@@ -19,7 +132,10 @@
     "price": 890000,
     "highlight": "350 m to MRT",
     "connection": "350m to MRT",
-    "tags": ["transit", "investment"],
+    "tags": [
+      "transit",
+      "investment"
+    ],
     "image": "assets/projects/linea-17.webp",
     "featured": true,
     "demo": true
@@ -31,7 +147,10 @@
     "price": 520000,
     "highlight": "Managed option",
     "connection": "Managed option available",
-    "tags": ["new", "investment"],
+    "tags": [
+      "new",
+      "investment"
+    ],
     "image": "assets/projects/the-verge.webp",
     "featured": true,
     "demo": true
@@ -42,7 +161,9 @@
     "location": "Klang Valley",
     "price": 650000,
     "connection": "Location details pending",
-    "tags": ["new"],
+    "tags": [
+      "new"
+    ],
     "image": "assets/projects/north-house.webp",
     "featured": true,
     "demo": true
