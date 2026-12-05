@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="In the heart of Setapak, PV22 brings together modern homes above and everyday shops below. Daily essentials are close at hand, with space to unwind at home and facilities including a swimming pool, gym, and pickleball courts.">
+<title>PV22 · The Home by Kobe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&amp;family=Marcellus&amp;display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--page:#0a1b17;--panel:#122d26;--white:#fff;--gold:#ffd04a;--gold-gradient:linear-gradient(104deg,#ffda53 0%,#e8a30f 23%,#ffd33a 43%,#fff096 57%,#f0b21b 76%,#ffdb55 100%);--display:"Cormorant Garamond",Georgia,serif;--body:Marcellus,Georgia,serif;--line:#3b5349;--shell:72rem}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:radial-gradient(ellipse at 12% 0,#1d3d32 0,transparent 42%),var(--page);color:var(--white);font:1rem/1.62 var(--body)}
+.wrap{width:min(calc(100% - 3rem),var(--shell));margin-inline:auto}
+a{color:inherit;text-underline-offset:.25em}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+button{font:inherit;cursor:pointer}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+header{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.75rem;border-bottom:1px solid var(--line)}
+header img{display:block;width:6.65rem;height:auto}
+.back{font-size:.88rem;color:var(--white);text-decoration:none}
+.back:hover{text-decoration:underline}
+.project-hero{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.44fr);gap:clamp(1.2rem,4.15vw,3.7rem);align-items:start;margin-top:clamp(1.3rem,4vw,3.15rem)}
+.project-summary{min-width:0;align-self:center}
+.project-heading{margin-bottom:1rem}
+.location,.price-label{color:var(--white);font-size:.88rem}
+h1,h2,.price strong{font-family:var(--display);letter-spacing:-.015em}
+h1{font-size:clamp(3rem,6.6vw,6.25rem);font-weight:700;line-height:.88;margin-bottom:.45rem}
+.price{padding:.8rem 0 .5rem;border-top:1px solid var(--line)}
+.price-label,.price strong{display:block}
+.price strong{font-size:clamp(1.5rem,3.45vw,3.25rem);line-height:1.1;width:max-content;max-width:100%;white-space:nowrap}
+.gold-text{color:var(--gold)}
+@supports (background-clip:text) or (-webkit-background-clip:text){
+ .gold-text{background-image:var(--gold-gradient);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+}
+@media(forced-colors:active){.gold-text{background:none;color:CanvasText;-webkit-text-fill-color:CanvasText}}
+.gallery{position:relative;min-width:0;padding:.38rem;border:1px solid #456258;border-radius:1rem;background:#102620}
+.gallery-stage{position:relative}
+.gallery-stage>a{display:block;position:relative;overflow:hidden;border-radius:.68rem;background:var(--panel)}
+.gallery-stage>a+a{margin-top:.6rem}
+.gallery-stage[data-interactive]>a{margin-top:0}
+.gallery-img{display:block;width:100%;aspect-ratio:1.85;object-fit:cover;object-position:center 57%}
+.photo-watermark{position:absolute;top:.65rem;left:.7rem;pointer-events:none;color:#fff;opacity:.49;text-shadow:0 1px 3px #06120e;font:700 clamp(.61rem,1.2vw,.84rem)/1.2 var(--display);letter-spacing:.08em}
+.modal-media{position:relative;width:fit-content;max-width:100%;margin-inline:auto}
+.gallery .expand{position:absolute;right:.65rem;top:.65rem;padding:.32rem .65rem;border-radius:99px;background:#0a1b17e8;color:var(--white);font-size:.77rem}
+.gallery-nav{position:absolute;inset:auto .65rem .65rem;display:grid;grid-template-columns:auto 1fr auto;align-items:center;pointer-events:none}
+.gallery-nav button{pointer-events:auto;background:#0a1b17ed;border-color:#c2a96e;color:var(--white)}
+#photo-count{justify-self:center;padding:.16rem .6rem;border-radius:99px;background:#0a1b17ed;color:var(--white);font-size:.75rem;letter-spacing:.08em;font-variant-numeric:tabular-nums}
+.gallery-rail{display:flex;gap:.42rem;overflow-x:auto;padding:.15rem .15rem .2rem;margin-top:.35rem;scroll-snap-type:x mandatory;scrollbar-color:#716748 transparent}
+.gallery-rail button{flex:0 0 calc((100% - .84rem)/3);min-width:0;overflow:hidden;padding:0;border:1px solid #426056;border-radius:.38rem;background:var(--panel);scroll-snap-align:start}
+.gallery-rail button[aria-pressed=true],.gallery-rail button:only-child{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.gallery-rail button:focus-visible{outline-offset:-3px}
+.gallery-rail img{display:block;width:100%;aspect-ratio:16/8;object-fit:cover;object-position:center 57%}
+.summary-facts{margin:.42rem 0 0}
+.facts.summary-facts div{border:0;padding:.2rem 0}
+.selling-points{display:flex;flex-wrap:wrap;gap:.42rem;margin:.85rem 0 0;padding:0;list-style:none}
+.selling-points li{max-width:100%;padding:.3rem .59rem;border:1px solid #917a4e;border-radius:.28rem;background:#182e26;color:#f0dfb5;font:500 .8rem/1.35 system-ui,sans-serif;overflow-wrap:anywhere}
+.project-facts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:clamp(1.4rem,4vw,3.4rem);padding:.65rem 0;border:1px solid #e7e7e3;border-radius:.95rem;background:#fff;color:#152923}
+.project-facts>div{display:grid;justify-items:start;align-content:start;min-width:0;gap:.24rem;padding:.65rem clamp(.55rem,1.9vw,1.2rem)}
+.project-facts>div+div{border-left:1px solid #dce5e1}
+.project-facts dt{margin-top:.12rem;color:#465a53}
+.project-facts dd{margin:0;overflow-wrap:anywhere}
+.fact-icon{position:relative;display:block;width:2.15em;height:2.15em;font-size:1.38rem;border:1px solid transparent;border-radius:50%}
+.icon-key{color:#155f47;background:#d6efe4}
+.icon-calendar{color:#124e87;background:#dcecff}
+.icon-pin{color:#95382c;background:#fce5df}
+.icon-builder{color:#573486;background:#eee3fa}
+.icon-title{color:#754a0d;background:#ffedc8}
+.fact-icon::before,.fact-icon::after{position:absolute;box-sizing:border-box;content:""}
+.icon-key::before{top:.53em;left:.5em;width:.58em;height:.58em;border:2px solid;border-radius:50%}
+.icon-key::after{top:1.17em;left:.88em;width:.68em;height:.25em;border-top:2px solid;border-right:2px solid;transform:rotate(42deg)}
+.icon-calendar::before{inset:.56em .46em .49em;border:2px solid;border-radius:.11em;background:radial-gradient(circle,currentColor 1px,transparent 1.3px) .03em .39em/.26em .22em}
+.icon-calendar::after{inset:.84em .46em auto;border-top:2px solid}
+.icon-pin::before{top:.52em;left:.62em;width:.81em;height:.81em;border:2px solid;border-radius:50% 50% 50% 0;transform:rotate(-45deg)}
+.icon-pin::after{top:.77em;left:.87em;width:.31em;height:.31em;border:2px solid;border-radius:50%}
+.icon-builder::before{inset:.44em .61em .44em;border:2px solid;border-radius:.08em}
+.icon-builder::after{top:.68em;left:.82em;width:.11em;height:.11em;border-radius:1px;background:currentColor;box-shadow:.27em 0,0 .24em,.27em .24em,0 .48em,.27em .48em}
+.icon-title::before{inset:.48em .52em;border:2px solid;border-radius:.08em}
+.icon-title::after{left:.75em;top:.81em;width:.58em;height:.43em;border-block:2px solid}
+.about{margin-top:clamp(1.5rem,4vw,3.3rem);padding-bottom:clamp(1.45rem,4vw,2.6rem);border-bottom:1px solid var(--line)}
+h2{font-weight:700;font-size:clamp(2rem,4.5vw,3.6rem);line-height:1.08}
+.about p{color:var(--white);max-width:55ch;margin-top:.68rem}
+.facts{align-self:end;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+.facts div{padding:.75rem 0;border-top:1px solid var(--line)}
+dt{color:var(--white);font-size:.8rem}
+dd{font-size:clamp(.92rem,2vw,1.15rem);font-weight:650;margin-top:.12rem}
+.layouts{margin-top:clamp(1.7rem,5vw,3.8rem)}
+.layout-menu{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0}
+.layout-menu button,.step{min-height:44px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--white)}
+.layout-menu button{padding:.42rem 1rem}
+.layout-menu button[aria-pressed=true]{background:#f0dbab;color:#172820;border-color:#f0dbab;font-weight:650}
+.layout{display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,.87fr);border:1px solid var(--line);border-radius:.8rem;overflow:hidden;background:var(--panel)}
+.plan-image{display:grid;place-items:center;background:#eee8dc;padding:.75rem;min-width:0}
+.plan-image img{display:block;width:100%;height:clamp(22rem,45vw,31rem);object-fit:contain}
+.plan-info{padding:clamp(.9rem,3vw,2.25rem);align-self:center}
+.plan-type{font:700 clamp(1.8rem,4vw,3rem)/1.06 var(--display)}
+.plan-info .facts{margin:.85rem 0;grid-template-columns:repeat(3,minmax(0,1fr))}
+.plan-info a{color:var(--white);font-size:.87rem}
+.plan-actions{display:flex;flex-direction:column;align-items:flex-start;gap:.35rem}
+.brochure-placeholder{display:inline-flex;align-items:center;gap:.4rem;color:#efd59a;font-size:.87rem;opacity:.65}
+.plan-garden{display:block;margin-top:.36rem;color:var(--gold);font-size:.9rem}
+.plan-controls{display:flex;justify-content:flex-end;align-items:center;gap:.65rem;margin-top:.65rem}
+.step{width:44px}
+.step:disabled{opacity:.45;cursor:default}
+#layout-count{color:var(--white);font-size:.82rem;font-variant-numeric:tabular-nums}
+.project-summary .cta{margin-top:clamp(.8rem,2vw,1.35rem)}
+.cta{display:inline-flex;align-items:center;min-height:44px;padding:.7rem 1rem;border-radius:99px;border:1px solid #fff5de;background:#fff0cc;color:#10291f;text-decoration:none;font-weight:700;box-shadow:0 2px 0 #07161066}
+.cta:hover{background:#ffe4a6;border-color:#ffdda0}
+.cta:active{background:#f7d995;box-shadow:none}
+footer{margin-top:clamp(2.4rem,6vw,4rem);padding:.9rem 0 1.9rem;border-top:1px solid var(--line);color:var(--white);font-size:.82rem}
+dialog{width:min(calc(100% - 1.2rem),60rem);max-height:92dvh;padding:.7rem;border:1px solid var(--line);border-radius:.8rem;background:#10241e;color:var(--white)}
+dialog::backdrop{background:#06100ef2}
+dialog form{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-bottom:.45rem}
+dialog form button{min-height:44px;padding:.45rem .8rem;border:1px solid var(--line);border-radius:99px;background:#214439;color:var(--white)}
+dialog img{display:block;max-width:100%;max-height:77dvh;object-fit:contain;margin:auto}
+@media(max-width:650px){
+ .wrap{width:calc(100% - 1.8rem)}
+ header{min-height:3.9rem}
+ .project-hero{grid-template-columns:minmax(0,1fr);gap:1rem}
+ .fact-icon{font-size:1.21rem}
+ .project-heading{margin-bottom:.7rem}
+ .project-facts{grid-template-columns:repeat(3,minmax(0,1fr));padding:.2rem 0}
+ .project-facts>div{padding:.65rem .5rem}
+ .project-facts>div:nth-child(3n+1){border-left:0}
+ .gallery-img{aspect-ratio:4/3}
+ .price{padding:.55rem 0}
+ .summary-facts{margin:.55rem 0 .85rem}
+ .layout{grid-template-columns:1fr}
+ .plan-image img{height:clamp(14rem,78vw,28rem)}
+ .plan-info{padding:.8rem}
+ .plan-info .facts{margin:.55rem 0}
+ .plan-actions{gap:0}
+ .plan-actions a{display:inline-flex;align-items:center;min-height:44px}
+}
+@media(max-width:370px){
+ .project-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .project-facts>div+div:nth-child(3n+1){border-left:1px solid #dce5e1}
+ .project-facts>div:nth-child(2n+1){border-left:0}
+}
+</style>
+<style id="editorial-reference">
+body{background:radial-gradient(ellipse at 9% 2%,#19372d 0,transparent 43%),#0a1a16}
+.project-hero{grid-template-columns:minmax(0,.82fr) minmax(0,1.48fr);gap:clamp(1.65rem,5vw,4.4rem)}
+.project-heading{margin-bottom:1.3rem}
+.project-heading h1{font-size:clamp(3.65rem,7.25vw,6.8rem);letter-spacing:-.04em}
+.location{font-size:.95rem}
+.price{border-top-color:#a68a5861;padding-top:1rem}
+.price strong{font-size:clamp(1.9rem,4.1vw,3.55rem);font-variant-numeric:lining-nums;letter-spacing:-.035em}
+.summary-facts{margin-top:.68rem;gap:1rem}
+.summary-facts dd{font-weight:700}
+.project-summary .cta{padding-inline:1.15rem;border-radius:.45rem}
+.gallery{padding:0;border-color:transparent;border-radius:0;background:transparent}
+.gallery-stage>a{border-radius:.58rem;outline:1px solid #c8a87652;outline-offset:-1px}
+.gallery-stage>a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.gallery-img{aspect-ratio:1.62;object-position:center 54%}
+.gallery .expand{top:auto;right:.7rem;bottom:.7rem;background:#0a1b17eb}
+.gallery:has(.gallery-nav:not([hidden])) .expand{top:.7rem;bottom:auto}
+.gallery-rail{margin-top:.55rem;padding:.16rem}
+.gallery-rail button{flex-basis:calc((100% - .84rem)/4);border-radius:.36rem}
+.project-facts{background:#fdfcf9;border-color:#f2eee5;border-radius:.72rem;padding:.78rem 0;color:#142b22}
+.project-facts>div{gap:.22rem;padding-inline:clamp(.55rem,2vw,1.35rem)}
+.project-facts>div+div{border-left-color:#e0ddd3}
+.project-facts dt{color:#56615b}
+.project-facts dd{font-weight:700}
+.about,.layouts{margin-top:clamp(1.9rem,4.7vw,3.5rem)}
+.about .gold-text,.layouts h2 .gold-text{background:none;color:var(--white);-webkit-text-fill-color:currentColor}
+@media(max-width:650px){
+ .project-hero{grid-template-columns:minmax(0,1fr);gap:1.15rem}
+ .project-heading{margin-bottom:.75rem}
+ .project-heading h1{font-size:clamp(3.35rem,12vw,4.7rem)}
+ .gallery-img{aspect-ratio:4/3;object-position:center 58%}
+ .gallery-rail button{flex-basis:calc((100% - .84rem)/3)}
+ .project-facts{padding:.25rem 0}
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+ <a href="../index.html" aria-label="The Home by Kobe homepage"><img src="../assets/the-home-logo-white.png" alt="The Home by Kobe"></a>
+ <a class="back" href="../?view=all#projects">← All projects</a>
+</header>
+<main class="wrap">
+ <section class="project-hero" aria-labelledby="project-name">
+  <div class="project-summary">
+   <div class="project-heading"><h1 id="project-name">PV22</h1><p class="location">Setapak</p></div>
+   <div class="price"><span class="price-label">Starting from</span><strong class="gold-text">RM 290,000</strong></div>
+   <dl class="facts summary-facts">
+        <div><dt>Bedroom options</dt><dd>1–3 rooms</dd></div>
+    <div><dt>Unit size</dt><dd>490–1,300 sq ft</dd></div>
+   </dl>
+   <ul class="selling-points" aria-label="Property highlights"><li>First Home Buyer</li><li>Family Living</li><li>Investment</li><li>300 m to MRT3</li><li>Walk to the shopping mall</li></ul>
+   <a class="cta" href="../index.html#contact">Plan your property viewing ↗</a>
+  </div>
+  <section class="gallery" aria-label="Project and facilities photos">
+   <div class="gallery-stage">
+  <a href="pv22-gallery-lobby.webp" data-enlarge="Lobby" aria-label="Enlarge Lobby">
+   <img class="gallery-img" src="pv22-gallery-lobby.webp" alt="Lobby" fetchpriority="high" decoding="async"><span class="photo-watermark" aria-hidden="true">The Home by Kobe</span><span class="expand">Enlarge photo ↗</span>
+  </a>
+  <a href="pv22-gallery-facade.webp" data-enlarge="Facade" aria-label="Enlarge Facade">
+   <img class="gallery-img" src="pv22-gallery-facade.webp" alt="Facade" loading="lazy" decoding="async"><span class="photo-watermark" aria-hidden="true">The Home by Kobe</span>
+  </a>
+  <a href="pv22-gallery-games-room.webp" data-enlarge="Games Room" aria-label="Enlarge Games Room">
+   <img class="gallery-img" src="pv22-gallery-games-room.webp" alt="Games Room" loading="lazy" decoding="async"><span class="photo-watermark" aria-hidden="true">The Home by Kobe</span>
+  </a>
+  <a href="pv22-gallery-gym.webp" data-enlarge="Gym" aria-label="Enlarge Gym">
+   <img class="gallery-img" src="pv22-gallery-gym.webp" alt="Gym" loading="lazy" decoding="async"><span class="photo-watermark" aria-hidden="true">The Home by Kobe</span>
+  </a>
+  <a href="pv22-gallery-ktv-room.webp" data-enlarge="KTV Room" aria-label="Enlarge KTV Room">
+   <img class="gallery-img" src="pv22-gallery-ktv-room.webp" alt="KTV Room" loading="lazy" decoding="async"><span class="photo-watermark" aria-hidden="true">The Home by Kobe</span>
+  </a>
+  <a href="pv22-gallery-multipurpose-hall.webp" data-enlarge="Multipurpose Hall" aria-label="Enlarge Multipurpose Hall">
+   <img class="gallery-img" src="pv22-gallery-multipurpose-hall.webp" alt="Multipurpose Hall" loading="lazy" decoding="async"><span class="photo-watermark" aria-hidden="true">The Home by Kobe</span>
+  </a>
+  <a href="pv22-gallery-pickleball-courts.webp" data-enlarge="Pickleball Courts" aria-label="Enlarge Pickleball Courts">
+   <img class="gallery-img" src="pv22-gallery-pickleball-courts.webp" alt="Pickleball Courts" loading="lazy" decoding="async"><span class="photo-watermark" aria-hidden="true">The Home by Kobe</span>
+  </a>
+  <a href="pv22-gallery-pool.webp" data-enlarge="Pool" aria-label="Enlarge Pool">
+   <img class="gallery-img" src="pv22-gallery-pool.webp" alt="Pool" loading="lazy" decoding="async"><span class="photo-watermark" aria-hidden="true">The Home by Kobe</span>
+  </a>
+    <div class="gallery-nav" hidden>
+     <button type="button" class="step" id="photo-back" aria-label="Previous photo">←</button>
+     <span id="photo-count" aria-live="polite" aria-atomic="true"></span>
+     <button type="button" class="step" id="photo-next" aria-label="Next photo">→</button>
+    </div>
+   </div>
+   <div class="gallery-rail" role="group" aria-label="Choose a photo" hidden></div>
+  </section>
+ </section>
+ <dl class="project-facts" aria-label="Project facts">
+  <div><span class="fact-icon icon-key" aria-hidden="true"></span><dt>Tenure</dt><dd>Leasehold</dd></div>
+  <div><span class="fact-icon icon-calendar" aria-hidden="true"></span><dt>Estimated completion</dt><dd>Q3 2028</dd></div>
+  <div><span class="fact-icon icon-pin" aria-hidden="true"></span><dt>Location</dt><dd>Setapak</dd></div>
+  <div><span class="fact-icon icon-builder" aria-hidden="true"></span><dt>Developer</dt><dd>Platinum Victory</dd></div>
+  <div><span class="fact-icon icon-title" aria-hidden="true"></span><dt>Property title</dt><dd>HDA</dd></div>
+ </dl>
+ <section class="about" aria-labelledby="about-title">
+  <h2 id="about-title">About the <span class="gold-text">property</span></h2>
+  <p>In the heart of Setapak, PV22 brings together modern homes above and everyday shops below. Daily essentials are close at hand, with space to unwind at home and facilities including a swimming pool, gym, and pickleball courts.</p>
+ </section>
+ <section class="layouts" aria-labelledby="layouts-title">
+  <h2 id="layouts-title"><span class="gold-text">Layouts</span></h2>
+  <div class="layout-menu" role="group" aria-label="Choose a unit type" hidden>
+      <button type="button" data-layout="0" aria-pressed="true">Type A / A(M)</button>
+   <button type="button" data-layout="1" aria-pressed="false">Type B / B(M)</button>
+   <button type="button" data-layout="2" aria-pressed="false">Type C / C(M)</button>
+   <button type="button" data-layout="3" aria-pressed="false">Type C1 / C1(M)</button>
+   <button type="button" data-layout="4" aria-pressed="false">Type D / D(M)</button>
+   <button type="button" data-layout="5" aria-pressed="false">Type E / E(M)</button>
+   <button type="button" data-layout="6" aria-pressed="false">Type E1 / E1(M)</button>
+  </div>
+  <article class="layout" aria-label="Type A / A(M)">
+   <a class="plan-image" href="pv22-floor-plan-a.webp" data-enlarge="Type A / A(M) floor plan" aria-label="Enlarge Type A / A(M) floor plan">
+    <img src="pv22-floor-plan-a.webp" alt="PV22 Type A / A(M) floor plan" width="670" height="950" decoding="async" loading="lazy">
+   </a>
+   <div class="plan-info">
+    <h3 class="plan-type">Type A / A(M)</h3>
+    
+    <dl class="facts">
+     <div><dt>Size</dt><dd>490 sq ft</dd></div>
+     <div><dt>Bedrooms</dt><dd>1</dd></div>
+     <div><dt>Bathrooms</dt><dd>1</dd></div>
+    </dl>
+    <div class="plan-actions">
+     <a href="pv22-floor-plan-a.webp" data-enlarge="Type A / A(M) floor plan">Enlarge floor plan ↗</a>
+     
+    </div>
+   </div>
+  </article>
+  <article class="layout" aria-label="Type B / B(M)">
+   <a class="plan-image" href="pv22-floor-plan-b.webp" data-enlarge="Type B / B(M) floor plan" aria-label="Enlarge Type B / B(M) floor plan">
+    <img src="pv22-floor-plan-b.webp" alt="PV22 Type B / B(M) floor plan" width="731" height="870" decoding="async" loading="lazy">
+   </a>
+   <div class="plan-info">
+    <h3 class="plan-type">Type B / B(M)</h3>
+    
+    <dl class="facts">
+     <div><dt>Size</dt><dd>700 sq ft</dd></div>
+     <div><dt>Bedrooms</dt><dd>2</dd></div>
+     <div><dt>Bathrooms</dt><dd>2</dd></div>
+    </dl>
+    <div class="plan-actions">
+     <a href="pv22-floor-plan-b.webp" data-enlarge="Type B / B(M) floor plan">Enlarge floor plan ↗</a>
+     
+    </div>
+   </div>
+  </article>
+  <article class="layout" aria-label="Type C / C(M)">
+   <a class="plan-image" href="pv22-floor-plan-c.webp" data-enlarge="Type C / C(M) floor plan" aria-label="Enlarge Type C / C(M) floor plan">
+    <img src="pv22-floor-plan-c.webp" alt="PV22 Type C / C(M) floor plan" width="751" height="860" decoding="async" loading="lazy">
+   </a>
+   <div class="plan-info">
+    <h3 class="plan-type">Type C / C(M)</h3>
+    
+    <dl class="facts">
+     <div><dt>Size</dt><dd>800 sq ft</dd></div>
+     <div><dt>Bedrooms</dt><dd>2</dd></div>
+     <div><dt>Bathrooms</dt><dd>2</dd></div>
+    </dl>
+    <div class="plan-actions">
+     <a href="pv22-floor-plan-c.webp" data-enlarge="Type C / C(M) floor plan">Enlarge floor plan ↗</a>
+     
+    </div>
+   </div>
+  </article>
+  <article class="layout" aria-label="Type C1 / C1(M)">
+   <a class="plan-image" href="pv22-floor-plan-c1.webp" data-enlarge="Type C1 / C1(M) floor plan" aria-label="Enlarge Type C1 / C1(M) floor plan">
+    <img src="pv22-floor-plan-c1.webp" alt="PV22 Type C1 / C1(M) floor plan" width="744" height="885" decoding="async" loading="lazy">
+   </a>
+   <div class="plan-info">
+    <h3 class="plan-type">Type C1 / C1(M)</h3>
+    
+    <dl class="facts">
+     <div><dt>Size</dt><dd>830 sq ft</dd></div>
+     <div><dt>Bedrooms</dt><dd>3</dd></div>
+     <div><dt>Bathrooms</dt><dd>2</dd></div>
+    </dl>
+    <div class="plan-actions">
+     <a href="pv22-floor-plan-c1.webp" data-enlarge="Type C1 / C1(M) floor plan">Enlarge floor plan ↗</a>
+     
+    </div>
+   </div>
+  </article>
+  <article class="layout" aria-label="Type D / D(M)">
+   <a class="plan-image" href="pv22-floor-plan-d.webp" data-enlarge="Type D / D(M) floor plan" aria-label="Enlarge Type D / D(M) floor plan">
+    <img src="pv22-floor-plan-d.webp" alt="PV22 Type D / D(M) floor plan" width="753" height="901" decoding="async" loading="lazy">
+   </a>
+   <div class="plan-info">
+    <h3 class="plan-type">Type D / D(M)</h3>
+    
+    <dl class="facts">
+     <div><dt>Size</dt><dd>1,000 sq ft</dd></div>
+     <div><dt>Bedrooms</dt><dd>3</dd></div>
+     <div><dt>Bathrooms</dt><dd>2</dd></div>
+    </dl>
+    <div class="plan-actions">
+     <a href="pv22-floor-plan-d.webp" data-enlarge="Type D / D(M) floor plan">Enlarge floor plan ↗</a>
+     
+    </div>
+   </div>
+  </article>
+  <article class="layout" aria-label="Type E / E(M)">
+   <a class="plan-image" href="pv22-floor-plan-e.webp" data-enlarge="Type E / E(M) floor plan" aria-label="Enlarge Type E / E(M) floor plan">
+    <img src="pv22-floor-plan-e.webp" alt="PV22 Type E / E(M) floor plan" width="1035" height="780" decoding="async" loading="lazy">
+   </a>
+   <div class="plan-info">
+    <h3 class="plan-type">Type E / E(M)</h3>
+    
+    <dl class="facts">
+     <div><dt>Size</dt><dd>1,300 sq ft</dd></div>
+     <div><dt>Bedrooms</dt><dd>3</dd></div>
+     <div><dt>Bathrooms</dt><dd>3</dd></div>
+    </dl>
+    <div class="plan-actions">
+     <a href="pv22-floor-plan-e.webp" data-enlarge="Type E / E(M) floor plan">Enlarge floor plan ↗</a>
+     
+    </div>
+   </div>
+  </article>
+  <article class="layout" aria-label="Type E1 / E1(M)">
+   <a class="plan-image" href="pv22-floor-plan-e1.webp" data-enlarge="Type E1 / E1(M) floor plan" aria-label="Enlarge Type E1 / E1(M) floor plan">
+    <img src="pv22-floor-plan-e1.webp" alt="PV22 Type E1 / E1(M) floor plan" width="1064" height="830" decoding="async" loading="lazy">
+   </a>
+   <div class="plan-info">
+    <h3 class="plan-type">Type E1 / E1(M)</h3>
+    
+    <dl class="facts">
+     <div><dt>Size</dt><dd>1,300 sq ft</dd></div>
+     <div><dt>Bedrooms</dt><dd>3</dd></div>
+     <div><dt>Bathrooms</dt><dd>3</dd></div>
+    </dl>
+    <div class="plan-actions">
+     <a href="pv22-floor-plan-e1.webp" data-enlarge="Type E1 / E1(M) floor plan">Enlarge floor plan ↗</a>
+     
+    </div>
+   </div>
+  </article>
+  <div class="plan-controls" hidden>
+   <button type="button" class="step" id="previous" aria-label="Previous layout">←</button>
+   <span id="layout-count" aria-live="polite">1 / 7</span>
+   <button type="button" class="step" id="next" aria-label="Next layout">→</button>
+  </div>
+ </section>
+</main>
+<footer class="wrap">The Home by Kobe</footer>
+<dialog id="image-view" aria-labelledby="view-title">
+ <form method="dialog"><strong id="view-title"></strong><button>Close</button></form>
+ <div class="modal-media">
+  <img alt="">
+  <span class="photo-watermark" id="modal-watermark" aria-hidden="true" hidden>The Home by Kobe</span>
+ </div>
+</dialog>
+<script>
+const photos = [...document.querySelectorAll(".gallery-stage > a")];
+if (photos.length) {
+  const stage = document.querySelector(".gallery-stage");
+  const rail = document.querySelector(".gallery-rail");
+  const back = document.querySelector("#photo-back");
+  const forward = document.querySelector("#photo-next");
+  const counter = document.querySelector("#photo-count");
+  const multiple = photos.length > 1;
+  let currentPhoto = 0;
+
+  function showPhoto(index) {
+    if (index < 0 || index >= photos.length) return;
+    currentPhoto = index;
+    photos.forEach((photo, position) => {photo.hidden = position !== index;});
+    if (multiple) thumbnails.forEach((button, position) => button.setAttribute("aria-pressed", String(position === index)));
+    counter.textContent = String(index + 1).padStart(2, "0") + " / " + String(photos.length).padStart(2, "0");
+    back.disabled = index === 0;
+    forward.disabled = index === photos.length - 1;
+    const selected = thumbnails[index].getBoundingClientRect();
+    const visible = rail.getBoundingClientRect();
+    if (selected.left < visible.left) rail.scrollLeft += selected.left - visible.left;
+    if (selected.right > visible.right) rail.scrollLeft += selected.right - visible.right;
+  }
+
+  const thumbnails = photos.map((photo, index) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.setAttribute("aria-label", multiple ? "Show photo " + (index + 1) + " of " + photos.length : "Enlarge project photo");
+    const image = document.createElement("img");
+    image.src = photo.querySelector("img").src;
+    image.alt = "";
+    image.loading = "lazy";
+    button.append(image);
+    button.addEventListener("click", () => multiple ? showPhoto(index) : photo.click());
+    rail.append(button);
+    return button;
+  });
+  back.addEventListener("click", () => showPhoto(currentPhoto - 1));
+  forward.addEventListener("click", () => showPhoto(currentPhoto + 1));
+  stage.dataset.interactive = "";
+  showPhoto(0);
+  document.querySelector(".gallery-nav").hidden = !multiple;
+  rail.hidden = false;
+}
+
+const layouts = [...document.querySelectorAll(".layout")];
+const tabs = [...document.querySelectorAll("[data-layout]")];
+const previous = document.querySelector("#previous");
+const next = document.querySelector("#next");
+let active = 0;
+
+function showLayout(index) {
+  if (index < 0 || index >= layouts.length) return;
+  active = index;
+  layouts.forEach((layout, i) => {layout.hidden = i !== index;});
+  tabs.forEach((tab, i) => tab.setAttribute("aria-pressed", String(i === index)));
+  previous.disabled = index === 0;
+  next.disabled = index >= layouts.length - 1;
+  document.querySelector("#layout-count").textContent = (index + 1) + " / " + layouts.length;
+}
+
+tabs.forEach(tab => tab.addEventListener("click", () => showLayout(Number(tab.dataset.layout))));
+previous.addEventListener("click", () => showLayout(active - 1));
+next.addEventListener("click", () => showLayout(active + 1));
+showLayout(0);
+document.querySelector(".layout-menu").hidden = layouts.length < 2;
+document.querySelector(".plan-controls").hidden = layouts.length < 2;
+
+const dialog = document.querySelector("#image-view");
+document.querySelector("main").addEventListener("click", event => {
+  const link = event.target.closest("[data-enlarge]");
+  if (!link || typeof dialog.showModal !== "function" || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  const thumbnail = (link.closest(".layout") || link).querySelector("img");
+  const full = dialog.querySelector("img");
+  full.src = thumbnail.currentSrc || thumbnail.src;
+  full.alt = thumbnail.alt;
+  dialog.querySelector("#view-title").textContent = link.dataset.enlarge;
+  dialog.querySelector("#modal-watermark").hidden = !thumbnail.classList.contains("gallery-img");
+  dialog.showModal();
+});
+</script>
+</body>
+</html>
