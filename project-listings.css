@@ -104,6 +104,9 @@
   color: #1b2b22;
 }
 
+.listing-tags[hidden] { display: none; }
+.dialog-copy { white-space: pre-line; }
+
 .listing-content {
   display: flex;
   flex: 1;

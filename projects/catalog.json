@@ -1,0 +1,50 @@
+[
+  {
+    "id": "north",
+    "title": "North House",
+    "location": "Mont Kiara",
+    "price": 680000,
+    "highlight": "2–4 rooms",
+    "connection": "2.4 km to station",
+    "tags": ["new", "transit"],
+    "badges": ["New launch"],
+    "image": "assets/projects/north-house.webp",
+    "featured": true,
+    "demo": true
+  },
+  {
+    "id": "linea",
+    "title": "Linea 17",
+    "location": "TRX",
+    "price": 890000,
+    "highlight": "350 m to MRT",
+    "connection": "350m to MRT",
+    "tags": ["transit", "investment"],
+    "image": "assets/projects/linea-17.webp",
+    "featured": true,
+    "demo": true
+  },
+  {
+    "id": "verge",
+    "title": "The Verge",
+    "location": "Old Klang Road",
+    "price": 520000,
+    "highlight": "Managed option",
+    "connection": "Managed option available",
+    "tags": ["new", "investment"],
+    "image": "assets/projects/the-verge.webp",
+    "featured": true,
+    "demo": true
+  },
+  {
+    "id": "east",
+    "title": "East Court",
+    "location": "Klang Valley",
+    "price": 650000,
+    "connection": "Location details pending",
+    "tags": ["new"],
+    "image": "assets/projects/north-house.webp",
+    "featured": true,
+    "demo": true
+  }
+]

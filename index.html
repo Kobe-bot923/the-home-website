@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="site-background.css">
   <link rel="stylesheet" href="home-journey.css?v=4">
   <link rel="stylesheet" href="founder.css?v=12">
-  <link rel="stylesheet" href="project-listings.css?v=4">
+  <link rel="stylesheet" href="project-listings.css?v=5">
   <script>
     if (new URLSearchParams(location.search).get("view") === "all") {
       document.documentElement.classList.add("project-catalog");
@@ -80,77 +80,10 @@
         </div>
       </div>
       <div class="project-grid" id="project-track">
-        <article class="project-card reveal" data-tags="new transit" data-project="north">
-          <div class="listing-media">
-            <img src="assets/projects/north-house.webp" width="768" height="512" alt="" loading="lazy" decoding="async">
-            <span class="listing-demo">Demo project</span>
-            <ul class="listing-tags" role="list">
-              <li>New launch</li>
-            </ul>
-          </div>
-          <div class="listing-content">
-            <div class="listing-meta"><span>Mont Kiara</span><span>2–4 rooms</span></div>
-            <h3>North House</h3>
-            <div class="listing-footer">
-              <span class="listing-price"><span class="listing-full-price">From <strong>RM 680,000</strong></span><strong class="listing-short-price">RM 680k</strong></span>
-              <button type="button" class="card-button" aria-label="View details for North House">View details <span aria-hidden="true">→</span></button>
-            </div>
-          </div>
-        </article>
-        <article class="project-card reveal" data-tags="transit investment" data-project="linea">
-          <div class="listing-media">
-            <img src="assets/projects/linea-17.webp" width="768" height="512" alt="" loading="lazy" decoding="async">
-            <span class="listing-demo">Demo project</span>
-            <ul class="listing-tags" role="list">
-              <li>Near MRT</li>
-              <li>Investment</li>
-            </ul>
-          </div>
-          <div class="listing-content">
-            <div class="listing-meta"><span>TRX</span><span>350 m to MRT</span></div>
-            <h3>Linea 17</h3>
-            <div class="listing-footer">
-              <span class="listing-price"><span class="listing-full-price">From <strong>RM 890,000</strong></span><strong class="listing-short-price">RM 890k</strong></span>
-              <button type="button" class="card-button" aria-label="View details for Linea 17">View details <span aria-hidden="true">→</span></button>
-            </div>
-          </div>
-        </article>
-        <article class="project-card reveal" data-tags="new investment" data-project="verge">
-          <div class="listing-media">
-            <img src="assets/projects/the-verge.webp" width="768" height="512" alt="" loading="lazy" decoding="async">
-            <span class="listing-demo">Demo project</span>
-            <ul class="listing-tags" role="list">
-              <li>New launch</li>
-              <li>Investment</li>
-            </ul>
-          </div>
-          <div class="listing-content">
-            <div class="listing-meta"><span>Old Klang Road</span><span>Managed option</span></div>
-            <h3>The Verge</h3>
-            <div class="listing-footer">
-              <span class="listing-price"><span class="listing-full-price">From <strong>RM 520,000</strong></span><strong class="listing-short-price">RM 520k</strong></span>
-              <button type="button" class="card-button" aria-label="View details for The Verge">View details <span aria-hidden="true">→</span></button>
-            </div>
-          </div>
-        </article>
-        <article class="project-card project-card-east reveal" data-tags="new" data-project="east">
-          <div class="listing-media">
-            <img src="assets/projects/north-house.webp" width="768" height="512" alt="" loading="lazy" decoding="async">
-            <span class="listing-demo">Demo project</span>
-            <ul class="listing-tags" role="list"><li>New launch</li></ul>
-          </div>
-          <div class="listing-content">
-            <div class="listing-meta"><span>Klang Valley</span></div>
-            <h3>East Court</h3>
-            <div class="listing-footer">
-              <span class="listing-price"><span class="listing-full-price">From <strong>RM 650,000</strong></span><strong class="listing-short-price">RM 650k</strong></span>
-              <button type="button" class="card-button" aria-label="View details for East Court">View details <span aria-hidden="true">→</span></button>
-            </div>
-          </div>
-        </article>
         <a class="listing-more" href="?view=all#projects">View all projects <span aria-hidden="true">→</span></a>
       </div>
-      <p class="demo-label">Demo listings with illustrative imagery and sample prices.</p>
+      <p class="demo-label" id="project-status" role="status">Loading projects…</p>
+      <noscript><p>Please enable JavaScript to browse projects.</p></noscript>
     </section>
 
     <section class="section map-section" id="map">
@@ -358,16 +291,34 @@
     <div><a href="https://www.facebook.com/TheHomebyKobe" target="_blank" rel="noreferrer">Facebook</a><a href="#top">Back to top</a></div>
   </footer>
 
-  <dialog class="project-dialog">
+  <template id="project-card-template">
+    <article class="project-card">
+      <div class="listing-media">
+        <img width="768" height="512" alt="" loading="lazy" decoding="async">
+        <span class="listing-demo">Demo project</span>
+        <ul class="listing-tags" role="list"></ul>
+      </div>
+      <div class="listing-content">
+        <div class="listing-meta"><span></span><span></span></div>
+        <h3></h3>
+        <div class="listing-footer">
+          <span class="listing-price"><span class="listing-full-price"></span><strong class="listing-short-price"></strong></span>
+          <button type="button" class="card-button">View details <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <dialog class="project-dialog" aria-labelledby="project-dialog-title">
     <button class="dialog-close" type="button" aria-label="Close project details">Close</button>
-    <p class="eyebrow">Project preview</p>
-    <h2 class="dialog-title">North House</h2>
-    <p class="dialog-location">Mont Kiara</p>
+    <p class="eyebrow dialog-eyebrow">Project details</p>
+    <h2 class="dialog-title" id="project-dialog-title"></h2>
+    <p class="dialog-location"></p>
     <div class="dialog-stats"><span><small>Indicative price</small><strong>From RM 680k</strong></span><span><small>Connection</small><strong>2.4 km to station</strong></span></div>
-    <p class="dialog-copy">This is a presentation prototype. Add the official brochure, layouts, facilities, developer details and verified pricing when available.</p>
+    <p class="dialog-copy"></p>
     <a class="button button-dark" href="#contact">Ask about this project</a>
   </dialog>
-  <script src="script.js?v=20261205-1"></script>
+  <script src="script.js?v=20261205-2"></script>
   <script src="client-stories.js" defer></script>
   <script type="module" src="earth.js?v=20261203-2"></script>
   <script src="home-journey.js" defer></script>
