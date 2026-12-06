@@ -1,5 +1,180 @@
 [
   {
+    "id": "m-nova",
+    "title": "M Nova",
+    "location": "Kepong",
+    "bedrooms": "2–4 rooms",
+    "price": 370000,
+    "size": "700–1,000 sq ft",
+    "tenure": "Leasehold",
+    "completion": "Q4 2026",
+    "titleType": "HDA",
+    "tags": [],
+    "sellingPoints": [
+      "Family Living",
+      "Coffee Bean Retail Below",
+      "8 Acres of Facilities",
+      "First Home Buyer",
+      "1.9 km to Kepong Metropolitan Park"
+    ],
+    "description": "M Nova is a serviced apartment development in Kepong with two- to four-bedroom homes. A landscaped podium brings together the pool and outdoor spaces, with shops within the development for everyday errands. Kepong Metropolitan Park is about 1.9 km away.",
+    "featured": true,
+    "developer": "Mah Sing",
+    "badges": [],
+    "highlight": "2–4 rooms",
+    "detailPage": "projects/m-nova.html",
+    "gallery": [
+      "projects/m-nova-gallery-facade.webp",
+      "projects/m-nova-gallery-entrance.webp",
+      "projects/m-nova-gallery-pool.webp",
+      "projects/m-nova-gallery-playground.webp",
+      "projects/m-nova-gallery-gardens.webp",
+      "projects/m-nova-gallery-podium.webp"
+    ],
+    "galleryCaptions": {
+      "projects/m-nova-gallery-facade.webp": "M Nova tower exterior",
+      "projects/m-nova-gallery-entrance.webp": "M Nova main entrance",
+      "projects/m-nova-gallery-pool.webp": "M Nova swimming pool",
+      "projects/m-nova-gallery-playground.webp": "M Nova playground",
+      "projects/m-nova-gallery-gardens.webp": "M Nova landscaped gardens",
+      "projects/m-nova-gallery-podium.webp": "M Nova podium facilities"
+    },
+    "image": "projects/m-nova-gallery-facade.webp",
+    "floorPlans": [
+      "projects/m-nova-plan-a.webp",
+      "projects/m-nova-plan-b.webp",
+      "projects/m-nova-plan-c.webp",
+      "projects/m-nova-plan-d.webp"
+    ],
+    "floorPlanSpecs": [
+      {
+        "type": "A",
+        "area": "700",
+        "bedrooms": 2,
+        "bathrooms": 2,
+        "gardenArea": "",
+        "width": 571,
+        "height": 623
+      },
+      {
+        "type": "B",
+        "area": "850",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "gardenArea": "",
+        "width": 570,
+        "height": 698
+      },
+      {
+        "type": "C",
+        "area": "1,000",
+        "bedrooms": 4,
+        "bathrooms": 2,
+        "gardenArea": "",
+        "width": 675,
+        "height": 661
+      },
+      {
+        "type": "D",
+        "area": "1,000",
+        "bedrooms": 4,
+        "bathrooms": 2,
+        "gardenArea": "",
+        "width": 676,
+        "height": 660
+      }
+    ]
+  },
+  {
+    "id": "m-aria",
+    "title": "M Aria",
+    "location": "Sentul",
+    "bedrooms": "3–4 rooms",
+    "price": 470000,
+    "size": "800–950 sq ft",
+    "tenure": "Freehold",
+    "completion": "Q4 2029",
+    "titleType": "Residential",
+    "tags": [
+      "mrt"
+    ],
+    "sellingPoints": [
+      "Freehold",
+      "Low Density",
+      "Butterfly Layout",
+      "Family Living",
+      "First Home Buyer"
+    ],
+    "description": "M Aria is a freehold development in Sentul with 606 homes and three- and four-bedroom layouts. The grounds include a podium pool, a children’s playground, a jogging trail and co-working space. Nearby LRT and MRT connections offer alternatives for getting around Kuala Lumpur.",
+    "featured": true,
+    "developer": "Mah Sing",
+    "badges": [],
+    "highlight": "3–4 rooms",
+    "detailPage": "projects/m-aria.html",
+    "gallery": [
+      "projects/m-aria-gallery-exterior.webp",
+      "projects/m-aria-gallery-playground.webp",
+      "projects/m-aria-gallery-pool-aerial.webp",
+      "projects/m-aria-gallery-pool-garden.webp",
+      "projects/m-aria-gallery-games-room.webp",
+      "projects/m-aria-gallery-gym.webp",
+      "projects/m-aria-gallery-collection-kiosk.webp"
+    ],
+    "galleryCaptions": {
+      "projects/m-aria-gallery-exterior.webp": "M Aria grand entrance",
+      "projects/m-aria-gallery-playground.webp": "M Aria outdoor playground",
+      "projects/m-aria-gallery-pool-aerial.webp": "Aerial view of the podium pool",
+      "projects/m-aria-gallery-pool-garden.webp": "M Aria pool and garden pavilion",
+      "projects/m-aria-gallery-games-room.webp": "Games room reference",
+      "projects/m-aria-gallery-gym.webp": "Gym reference",
+      "projects/m-aria-gallery-collection-kiosk.webp": "Food collection kiosk reference"
+    },
+    "image": "projects/m-aria-gallery-exterior.webp",
+    "floorPlans": [
+      "projects/m-aria-plan-a.webp",
+      "projects/m-aria-plan-a2.webp",
+      "projects/m-aria-plan-b.webp"
+    ],
+    "floorPlanSpecs": [
+      {
+        "type": "A",
+        "area": "800",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "gardenArea": "",
+        "width": 547,
+        "height": 624
+      },
+      {
+        "type": "A2",
+        "area": "840",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "gardenArea": "",
+        "width": 533,
+        "height": 608
+      },
+      {
+        "type": "B",
+        "area": "950",
+        "bedrooms": 4,
+        "bathrooms": 2,
+        "gardenArea": "",
+        "width": 633,
+        "height": 585
+      }
+    ],
+    "galleryNotes": {
+      "projects/m-aria-gallery-exterior.webp": "Artist’s impression",
+      "projects/m-aria-gallery-playground.webp": "Artist’s impression",
+      "projects/m-aria-gallery-pool-aerial.webp": "Artist’s impression",
+      "projects/m-aria-gallery-pool-garden.webp": "Artist’s impression",
+      "projects/m-aria-gallery-games-room.webp": "Stock image for reference only",
+      "projects/m-aria-gallery-gym.webp": "Stock image for reference only",
+      "projects/m-aria-gallery-collection-kiosk.webp": "Reference photo from M Oscar"
+    }
+  },
+  {
     "title": "M Azura",
     "location": "Setapak",
     "price": 385000,
