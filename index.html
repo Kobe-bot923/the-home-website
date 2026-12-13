@@ -86,44 +86,12 @@
       <noscript><p>Please enable JavaScript to browse projects.</p></noscript>
     </section>
 
-    <section class="section map-section" id="map">
+    <section class="section map-section" id="map" aria-labelledby="project-map-title">
       <div class="map-copy reveal">
         <p class="eyebrow">Connected living</p>
-        <h2>See where life<br>meets the city.</h2>
-        <p>Explore projects by neighbourhood and transit connection. Select a pin to preview the project and its nearest MRT line.</p>
-        <div class="map-legend">
-          <span><i class="legend-line line-green"></i>MRT Kajang Line</span>
-          <span><i class="legend-line line-yellow"></i>MRT Putrajaya Line</span>
-        </div>
-        <div class="map-selection" aria-live="polite">
-          <span class="selection-number">01</span>
-          <div><strong>North House</strong><small>Mont Kiara · 2.4 km to station</small></div>
-        </div>
-      </div>
-      <div class="map-stage reveal" aria-label="Interactive 3D project map">
-        <div class="map-plane">
-          <svg viewBox="0 0 760 570" role="img" aria-label="Stylised Klang Valley rail map">
-            <defs>
-              <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="1"/></pattern>
-            </defs>
-            <rect width="760" height="570" fill="url(#grid)"/>
-            <path class="district" d="M72 90L280 42l132 93-37 153-206 49L51 240z"/>
-            <path class="district" d="M420 124l216-24 78 154-91 116-212-42-39-122z"/>
-            <path class="district" d="M159 347l206-48 95 95-54 130-227 5-83-92z"/>
-            <path class="rail rail-green" d="M-20 491C140 430 183 451 284 337S476 240 790 154"/>
-            <path class="rail rail-yellow" d="M52-30C103 90 187 155 326 196S518 325 684 598"/>
-            <g class="stations">
-              <circle cx="151" cy="424" r="5"/><circle cx="286" cy="335" r="5"/><circle cx="402" cy="275" r="5"/><circle cx="541" cy="225" r="5"/><circle cx="619" cy="338" r="5"/><circle cx="329" cy="197" r="5"/><circle cx="206" cy="163" r="5"/>
-            </g>
-          </svg>
-          <button class="map-pin pin-one active" data-project="north" style="--x:31%;--y:30%"><span>01</span></button>
-          <button class="map-pin pin-two" data-project="linea" style="--x:54%;--y:48%"><span>02</span></button>
-          <button class="map-pin pin-three" data-project="verge" style="--x:37%;--y:71%"><span>03</span></button>
-          <span class="map-label label-one">Mont Kiara</span>
-          <span class="map-label label-two">TRX</span>
-          <span class="map-label label-three">Old Klang Road</span>
-        </div>
-        <div class="map-controls"><button class="map-tilt active" type="button">3D</button><button class="map-tilt" type="button">2D</button></div>
+        <h2 id="project-map-title">See where life<br>meets the city.</h2>
+        <p>Explore Kuala Lumpur projects and compare walking or driving distances to nearby train stations.</p>
+        <a class="button button-light" href="map.html">Open project map <span aria-hidden="true">↗</span></a>
       </div>
     </section>
 
